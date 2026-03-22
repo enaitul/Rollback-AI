@@ -1,0 +1,130 @@
+/* ---------------- GLOBAL ---------------- */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans',
+    'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f6fa; /* subtle dashboard background */
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* ---------------- AI CARD ---------------- */
+.ai-card {
+  margin: 20px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ai-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Title */
+.ai-card h2 {
+  margin: 0 0 10px 0;
+  font-size: 20px;
+  color: #1f2937;
+}
+
+/* ---------------- INPUT GROUP ---------------- */
+.ai-input-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Input styling */
+.ai-input-group input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ai-input-group input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.15);
+}
+
+/* Button styling */
+.ai-input-group button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.ai-input-group button:hover {
+  background-color: #0056b3;
+}
+
+.ai-input-group button:active {
+  transform: scale(0.97);
+}
+
+/* ---------------- RESULT ---------------- */
+.ai-result {
+  margin-top: 15px;
+  background: #f8fafc;
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 4px solid #007bff;
+}
+
+.ai-result strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #374151;
+}
+
+.ai-result p {
+  margin: 0;
+  color: #111827;
+  line-height: 1.5;
+  white-space: pre-wrap; /* keeps AI formatting clean */
+}
+
+.ai-line {
+  padding: 8px;
+  margin: 6px 0;
+  border-radius: 6px;
+  background: #f1f5f9;
+}
+
+.ai-line.error {
+  background: #ffe5e5;
+  color: #b91c1c;
+}
+
+.ai-line.warn {
+  background: #fff7e6;
+  color: #b45309;
+}
+
+.ai-line.critical {
+  background: #ffcccc;
+  color: #7f1d1d;
+  font-weight: bold;
+}
+
+.ai-line.info {
+  background: #e0f2fe;
+  color: #0369a1;
+}
